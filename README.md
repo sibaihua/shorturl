@@ -2,6 +2,16 @@
 
 一个轻量、自托管的短网址系统：原生 PHP + SQLite，无框架、无 Composer 依赖，自带管理后台、REST API 与二维码功能。
 
+![短链管理后台](docs/screenshots/links.png)
+
+| 二维码弹窗 | API 文档 | 登录页 |
+| :---: | :---: | :---: |
+| ![二维码弹窗](docs/screenshots/qr-dialog.png) | ![API 文档](docs/screenshots/docs.png) | ![登录页](docs/screenshots/login.png) |
+
+| API 令牌 | 手机端 |
+| :---: | :---: |
+| ![API 令牌](docs/screenshots/tokens.png) | ![手机端短链管理](docs/screenshots/links-mobile.png) |
+
 ## 功能特性
 
 - **短链管理**：创建、编辑、搜索、分页、删除、备注、有效期（过期返回 410）；自定义字符支持 1–64 位（后台可调），留空自动生成（默认 4 位，后台可调）
@@ -130,6 +140,7 @@ inc/
   qrlib/phpqrcode.php     PHP QR Code 编码库（LGPL-3.0）
   config.example.php      配置示例
   views/                  后台与文档视图
+docs/screenshots/         README 界面预览图
 storage/                  运行时生成：SQLite 数据库、WAL、标记文件（不提交）
 ```
 
